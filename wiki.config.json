@@ -11,5 +11,8 @@
     "type": "freedom-account",
     "openPaths": "^/(skills/|generators/)"
   },
-  "description": "Mentor-sourced ground truth for principals building agentic businesses. A business is agentic when it applies AI to its highest and best use, multiplying its potential without hollowing out what makes it worth running."
+  "description": "Mentor-sourced ground truth for principals building agentic businesses. A business is agentic when it applies AI to its highest and best use, multiplying its potential without hollowing out what makes it worth running.",
+  "hero": {
+    "stylePack": "warm-editorial-titled"
+  }
 }
