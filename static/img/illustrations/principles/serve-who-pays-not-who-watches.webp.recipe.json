@@ -1,0 +1,153 @@
+{
+  "mode": "derive",
+  "derivedFrom": "illustrations/principles/serve-who-pays-not-who-watches.png",
+  "sourceRecipe": "illustrations/principles/serve-who-pays-not-who-watches.png.recipe.json",
+  "generator": "optimize-images.py (wiki optimize-images)",
+  "generatedAt": "2026-11-29T17:14:27.094Z",
+  "asset": "static/img/illustrations/principles/serve-who-pays-not-who-watches.webp",
+  "stylePack": "warm-editorial-titled",
+  "wikiHero": {
+    "slug": "principles/serve-who-pays-not-who-watches",
+    "title": "SERVE WHO PAYS",
+    "labels": [
+      "The crowd gives attention, never the rent.",
+      "The customers who pay sit waiting.",
+      "She turns her chair to the people who pay."
+    ],
+    "beats": [
+      "A founder in a rust cardigan sits at her desk facing a glowing translucent amber laptop; on its screen a vast faceless grey crowd cheers and tiny like-hearts float up, while on the desk beside her an open cash box sits empty",
+      "Same founder at the same desk seen from behind her shoulder; the laptop screen still roars with the grey crowd, while across the warm room three customers sit in chairs by the door holding their own phones and checking the clock, unattended",
+      "Same founder has turned her chair toward the three customers and is talking with them face to face; on the glowing amber laptop behind her the Chief of Agents in a gold cap and small sub-agents work through a tidy list of the customers' requests, and the grey crowd on the screen has faded to a ghost"
+    ],
+    "layout": "row",
+    "tier": "best",
+    "adapter": "abu"
+  },
+  "readback": {
+    "rounds": 2,
+    "overruled": false,
+    "verdicts": [
+      {
+        "assertion": "every face the camera sees from the front, three-quarter front or full profile has its visible eyes open and clearly drawn unless the person is plainly asleep; an eye there drawn closed, blank or hidden under hair or glare is a DEFECT. A person seen from behind or over the shoulder (the back of the head, or a lost profile showing at most a cheek and the edge of an eye) is not required to show their eyes and is never a DEFECT under this line",
+        "verdict": "PASS",
+        "note": "Visible human faces have open, drawn eyes or are viewed from behind/over the shoulder where eyes are not required."
+      },
+      {
+        "assertion": "no lettering beyond the declared strings; invented words on folders, screens or tags are a DEFECT",
+        "verdict": "PASS",
+        "note": "I see only the title and the three panel labels; no invented readable words on devices or props."
+      },
+      {
+        "assertion": "a screen faces the person using it, never the viewer",
+        "verdict": "PASS",
+        "note": "The laptop and phones are oriented toward their users, not set up as front-facing screens for the viewer."
+      },
+      {
+        "assertion": "exactly 3 panels, one per beat, no more and no fewer",
+        "verdict": "PASS",
+        "note": "There are exactly three illustrated panels."
+      },
+      {
+        "assertion": "the panels sit in one horizontal row, read left to right, with cream gutters and no drawn borders",
+        "verdict": "PASS",
+        "note": "The three panels sit in one horizontal row with cream gutters and no drawn outline borders."
+      },
+      {
+        "assertion": "warm editorial painterly illustration, soft brushwork; NOT comic, NOT flat vector, NOT photoreal, NOT 3D",
+        "verdict": "PASS",
+        "note": "The image is a warm painterly editorial illustration with soft brushwork, not vector, comic, photoreal, or 3D."
+      },
+      {
+        "assertion": "muted natural palette on a warm cream ground",
+        "verdict": "PASS",
+        "note": "The palette is muted and natural on a warm cream ground."
+      },
+      {
+        "assertion": "no figure carries the likeness the style references leak: nobody wears a denim or jean jacket, a chest patch, a smiley-face badge, an enamel pin or a white tee under an open jacket, and nobody is a recognizable real public figure; any of these is a DEFECT. People are ordinary and drawn from the scene's own description",
+        "verdict": "PASS",
+        "note": "No one wears a denim jacket, chest patch, smiley badge, enamel pin, or white tee under an open jacket, and no public figure is recognizable."
+      },
+      {
+        "assertion": "ONE consistent cast: the person using the glowing laptop is the same person in every panel they appear in, with the same face, hair, age and clothing. That recurrence is the strip's law and is never a DEFECT; a different person in that role from one panel to the next is a DEFECT",
+        "verdict": "PASS",
+        "note": "The laptop user is consistently the same woman with the same hair, face, age, and rust sweater."
+      },
+      {
+        "assertion": "whoever is using the glowing laptop is shot from behind them, over their shoulder: they are nearer to the camera than the laptop is, its screen faces them, and we look past them into it. A laptop standing between the camera and the person using it, whichever way its lid faces, is a DEFECT",
+        "verdict": "PASS",
+        "note": "When she uses the glowing laptop, she is nearer the camera and we look over her shoulder toward the screen."
+      },
+      {
+        "assertion": "every declared string is present and spelled character-exact; a near-miss is a DEFECT",
+        "verdict": "PASS",
+        "note": "All declared strings are present with the expected wording and punctuation."
+      },
+      {
+        "assertion": "no text beyond the declared strings; invented lettering is a DEFECT",
+        "verdict": "PASS",
+        "note": "No extra readable text appears beyond the declared title and labels."
+      },
+      {
+        "assertion": "the title bar sits across the top margin and each label in its own band at the top of its panel, never lettered over the artwork; there is no footer bar and none is expected",
+        "verdict": "PASS",
+        "note": "The title is across the top margin and each label is in its own top band; there is no footer bar."
+      },
+      {
+        "assertion": "DEVICE FACING: for EVERY phone, laptop, tablet or monitor in frame, crop-zoom the device together with the person using it. The glowing display is on the side that faces its user. If the viewer can see the screen's content AND the user is on the far side of the device (the device sits between the camera and the user's face), the screen is on the wrong side of the device: DEFECT. A visible screen passes only when the shot is over the user's shoulder, or when nobody in frame is using the device. AND THE SECOND DEFECT, which an anatomically correct render still commits: if what the screen shows (or fails to show) is part of what this beat argues, and the camera is in FRONT of the user so the viewer sees the back of the device and not the display, the beat has been shot from a position that cannot show its own subject: DEFECT. Judge it by the beat, not by the anatomy; a clean view of the back of the device is a correct picture of the wrong thing.",
+        "verdict": "PASS",
+        "note": "Visible screens are either over the user's shoulder or not actively being used, and phone displays face their holders."
+      },
+      {
+        "assertion": "READABLE SURFACE: every page, card, sign, letter or other writing surface is oriented for the person reading it in the scene, not rotated flat to the lens. A surface whose reader is looking at it from the wrong side, or whose writing faces the camera while its reader faces away: DEFECT.",
+        "verdict": "PASS",
+        "note": "Readable surfaces and devices appear oriented toward the people using or reading them in the scene."
+      },
+      {
+        "assertion": "VEHICLE SEAT FACING: every rider or passenger in a moving vehicle faces the direction of travel unless the scene says otherwise. A rider facing backward in a forward-moving vehicle: DEFECT.",
+        "verdict": "PASS",
+        "note": "There are no moving vehicles or passengers shown."
+      },
+      {
+        "assertion": "SEATED ANATOMY: every seated figure has a waist, a lap and a seat under them, with the table in front of the body. A torso emerging from the tabletop with nothing beneath it: DEFECT.",
+        "verdict": "PASS",
+        "note": "Seated figures have visible seats, waists, laps, or appropriate lower-body placement rather than emerging from tabletops."
+      },
+      {
+        "assertion": "NO UI CHROME: no screen or surface carries invented interface furniture, menus, buttons, status bars or lettering the caller did not declare. Any such chrome: DEFECT.",
+        "verdict": "PASS",
+        "note": "The screens show no invented menus, buttons, status bars, or UI lettering."
+      },
+      {
+        "assertion": "the title bar across the top reads exactly \"SERVE WHO PAYS\", character for character, with no letter missing, doubled, swapped or invented",
+        "verdict": "PASS",
+        "note": "The title reads exactly \u201cSERVE WHO PAYS.\u201d"
+      },
+      {
+        "assertion": "the label band on panel 1 reads exactly \"The crowd gives attention, never the rent.\", character for character, with no letter missing, doubled, swapped or invented",
+        "verdict": "PASS",
+        "note": "Panel 1 label reads \u201cThe crowd gives attention, never the rent.\u201d"
+      },
+      {
+        "assertion": "the label band on panel 2 reads exactly \"The customers who pay sit waiting.\", character for character, with no letter missing, doubled, swapped or invented",
+        "verdict": "PASS",
+        "note": "Panel 2 label reads \u201cThe customers who pay sit waiting.\u201d"
+      },
+      {
+        "assertion": "the label band on panel 3 reads exactly \"She turns her chair to the people who pay.\", character for character, with no letter missing, doubled, swapped or invented",
+        "verdict": "PASS",
+        "note": "Panel 3 label reads \u201cShe turns her chair to the people who pay.\u201d"
+      }
+    ]
+  },
+  "transforms": [
+    {
+      "tool": "scripts/optimize-images.py",
+      "op": "webp",
+      "quality": 80,
+      "maxWidth": 1536,
+      "from": "static/img/illustrations/principles/serve-who-pays-not-who-watches.png",
+      "fromSha256": "5f3b4fa070fedc81e5121e31d2b1a5e6d886fd710564c2a71add5cb6b58980a8",
+      "at": "2026-11-29T17:14:30.368278+00:00"
+    }
+  ]
+}

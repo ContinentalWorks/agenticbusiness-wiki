@@ -51,4 +51,5 @@ Content converts only the small fraction of warmed viewers who act on their own.
 - [It's Not Cold If They Liked Your Post](/principles/not-cold-if-they-liked-your-post): harvesting the 95 percent the content warms but never converts
 - [Get Pathologically Close to the Customer](/principles/pathologically-close-to-the-customer): where the substance of the posts comes from
 - [Customers Sniff the Slop](/principles/customers-sniff-the-slop): why generic content trains the algorithm on nothing
+- [Serve Who Pays, Not Who Watches](/principles/serve-who-pays-not-who-watches): the test for whether a post should exist at all, and what untargeted content costs
 - [Finn Mallery](/mentors/finn-mallery): the mentor who distilled the playbook

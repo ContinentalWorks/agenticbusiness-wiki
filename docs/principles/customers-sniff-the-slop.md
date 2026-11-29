@@ -69,6 +69,7 @@ If any of those four are missing, the business is leaking customers in ways the 
 
 - [Niche Domination](/principles/niche-domination): the upstream principle. Customer obsession at the subculture grain is what makes the niche dominable.
 - [The Magic Moment](/principles/the-magic-moment): the touchpoint where customers convert from "this is decent" to "this business gets me." That moment cannot be slop.
+- [Serve Who Pays, Not Who Watches](/principles/serve-who-pays-not-who-watches): the same failure on the content side, where the audience gets the effort the customers needed.
 - [Dinosaurs Versus Native](/principles/dinosaurs-versus-native): the strategic context. Incumbents disadvantage themselves by deploying AI without coaching it on what their customers actually want.
 - [AI Is Your Smartest, Most Coachable Friend Who Has Read Everything But Experienced Nothing](https://appliedai.wiki/perspectives/ai-is-your-smartest-most-coachable-friend): the craft-side model of why coaching is the load-bearing input.
 - [Propaganda-Weighted Average](https://appliedai.wiki/concepts/propaganda-weighted-average): the mechanism for what AI defaults to without ground-truth pull.
