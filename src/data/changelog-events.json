@@ -2452,6 +2452,14 @@
     }
   ],
   "pageDates": {
+    "changelog": {
+      "updated": "2026-12-22T05:32:47-06:00",
+      "created": "2026-05-17T12:48:00-05:00"
+    },
+    "start-here/index": {
+      "updated": "2026-12-22T05:32:47-06:00",
+      "created": "2026-05-15T17:17:56-04:00"
+    },
     "principles/customers-sniff-the-slop": {
       "updated": "2026-11-29T09:19:08-08:00",
       "created": "2026-05-28T15:29:16-05:00"
@@ -2467,10 +2475,6 @@
     "principles/train-the-algorithm-not-an-audience": {
       "updated": "2026-11-29T09:19:08-08:00",
       "created": "2026-08-08T00:25:23-05:00"
-    },
-    "start-here/index": {
-      "updated": "2026-11-14T08:34:14-05:00",
-      "created": "2026-05-15T17:17:56-04:00"
     },
     "start-here/what-is-an-agentic-business": {
       "updated": "2026-11-14T08:34:14-05:00",
@@ -2755,10 +2759,6 @@
     "principles/protect-the-mission-vehicle": {
       "updated": "2026-05-17T14:30:08-05:00",
       "created": "2026-05-17T14:30:08-05:00"
-    },
-    "changelog": {
-      "updated": "2026-05-17T12:48:00-05:00",
-      "created": "2026-05-17T12:48:00-05:00"
     },
     "concepts/index": {
       "updated": "2026-05-15T16:30:38-05:00",
