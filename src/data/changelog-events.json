@@ -1,6 +1,36 @@
 {
   "changeEvents": [
     {
+      "id": "principles/customers-sniff-the-slop@f832392a5a86b5bf517134782bfa34aea9c23577",
+      "type": "updated",
+      "date": "2026-11-29T09:19:08-08:00",
+      "docKey": "principles/customers-sniff-the-slop",
+      "routePath": "/principles/customers-sniff-the-slop",
+      "section": "principles",
+      "title": "Customers Sniff the Slop",
+      "description": "Customers can tell when an operator puts less effort into them. AI ships slop unless coached extremely. Warm touchpoints cannot be replaced with bots. Coach the AI; protect the human."
+    },
+    {
+      "id": "principles/serve-who-pays-not-who-watches@f832392a5a86b5bf517134782bfa34aea9c23577",
+      "type": "new",
+      "date": "2026-11-29T09:19:08-08:00",
+      "docKey": "principles/serve-who-pays-not-who-watches",
+      "routePath": "/principles/serve-who-pays-not-who-watches",
+      "section": "principles",
+      "title": "Serve Who Pays, Not Who Watches",
+      "description": "An audience pays in attention. Customers pay in money and trust. Content made for the audience costs you your know-how, your judgment, and hours your customers needed. Post only when the post does a job the business needs."
+    },
+    {
+      "id": "principles/train-the-algorithm-not-an-audience@f832392a5a86b5bf517134782bfa34aea9c23577",
+      "type": "updated",
+      "date": "2026-11-29T09:19:08-08:00",
+      "docKey": "principles/train-the-algorithm-not-an-audience",
+      "routePath": "/principles/train-the-algorithm-not-an-audience",
+      "section": "principles",
+      "title": "Train the Algorithm, Not an Audience",
+      "description": "Social platforms now push content by interest graph, so followers barely matter. Hyper-specific content aimed at one customer profile turns the algorithm into a free distribution channel."
+    },
+    {
       "id": "start-here/what-is-an-agentic-business@382f8d433524ba4d8b9e0f12831a8d4bcc23b5f8",
       "type": "updated",
       "date": "2026-11-14T08:34:14-05:00",
@@ -2422,6 +2452,22 @@
     }
   ],
   "pageDates": {
+    "principles/customers-sniff-the-slop": {
+      "updated": "2026-11-29T09:19:08-08:00",
+      "created": "2026-05-28T15:29:16-05:00"
+    },
+    "principles/index": {
+      "updated": "2026-11-29T09:19:08-08:00",
+      "created": "2026-05-15T16:30:38-05:00"
+    },
+    "principles/serve-who-pays-not-who-watches": {
+      "updated": "2026-11-29T09:19:08-08:00",
+      "created": "2026-11-29T09:19:08-08:00"
+    },
+    "principles/train-the-algorithm-not-an-audience": {
+      "updated": "2026-11-29T09:19:08-08:00",
+      "created": "2026-08-08T00:25:23-05:00"
+    },
     "start-here/index": {
       "updated": "2026-11-14T08:34:14-05:00",
       "created": "2026-05-15T17:17:56-04:00"
@@ -2453,10 +2499,6 @@
     "concepts/imago-dei-unicorn": {
       "updated": "2026-10-14T17:04:32-04:00",
       "created": "2026-05-17T12:37:01-05:00"
-    },
-    "principles/index": {
-      "updated": "2026-08-29T17:29:32-05:00",
-      "created": "2026-05-15T16:30:38-05:00"
     },
     "principles/own-the-incentive-loop": {
       "updated": "2026-08-29T17:24:36-05:00",
@@ -2505,10 +2547,6 @@
     "principles/customer-financed-acquisition": {
       "updated": "2026-08-29T07:30:23-04:00",
       "created": "2026-05-22T12:56:11-05:00"
-    },
-    "principles/customers-sniff-the-slop": {
-      "updated": "2026-08-29T07:30:23-04:00",
-      "created": "2026-05-28T15:29:16-05:00"
     },
     "principles/dinosaurs-versus-native": {
       "updated": "2026-08-29T07:30:23-04:00",
@@ -2629,10 +2667,6 @@
     "principles/three-sentence-discipline": {
       "updated": "2026-08-29T07:30:23-04:00",
       "created": "2026-05-28T00:26:22-05:00"
-    },
-    "principles/train-the-algorithm-not-an-audience": {
-      "updated": "2026-08-29T07:30:23-04:00",
-      "created": "2026-08-08T00:25:23-05:00"
     },
     "principles/version-control-the-work-product": {
       "updated": "2026-08-29T07:30:23-04:00",
