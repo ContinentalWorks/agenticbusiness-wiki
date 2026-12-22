@@ -27,8 +27,8 @@
     "template:version": "node scripts/check-template-version.mjs",
     "test:template-version": "node --test scripts/check-template-version.test.mjs",
     "test:share": "node --import ./scripts/ts-resolve-hooks.mjs --test plugins/share-view-plugin/src/*.test.ts",
-    "prepare": "node scripts/install-hooks.mjs",
-    "refresh:dates": "node --import ./scripts/ts-resolve-hooks.mjs scripts/refresh-dates.mjs"
+    "prepare": "wiki install-hooks",
+    "refresh:dates": "wiki refresh-dates"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",
@@ -36,7 +36,7 @@
     "@docusaurus/plugin-content-docs": "3.10.1",
     "@docusaurus/preset-classic": "3.10.1",
     "@mdx-js/react": "^3.0.0",
-    "@supersuit/docusaurus-preset-wiki": "^1.29.0",
+    "@supersuit/docusaurus-preset-wiki": "^1.30.0",
     "clsx": "^2.0.0",
     "glob": "^13.0.6",
     "gray-matter": "^4.0.3",
