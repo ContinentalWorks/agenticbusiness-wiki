@@ -98,3 +98,4 @@ If the operator cannot answer those four, the business is operating on borrowed 
 - [Dinosaurs Versus Native](/principles/dinosaurs-versus-native): the strategic-choice frame for AI-native operators choosing their substrate posture.
 - [Hire the Independent Implementer](/principles/hire-the-independent-implementer): the people-side companion to building a substrate that does not depend on any one vendor's roadmap.
 - [The Sovereign AI Pioneer](/mentors/the-sovereign-ai-pioneer): the mentor who articulated this principle.
+- [Rent The Intelligence And Own The Rest](https://wiki.supersuit.co/perspectives/rent-the-intelligence-and-own-the-rest): the other side of this argument, with costs from December 2026. It says that most people and companies should rent the AI and own their files, records and skills.
